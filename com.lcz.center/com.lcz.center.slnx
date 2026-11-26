@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="com.lcz.BLL/com.lcz.BLL.csproj" Id="a1d2e184-ab10-4cf7-9aed-1f4a03668e7e" />
+  <Project Path="com.lcz.Comm/com.lcz.Comm.csproj" Id="72f47188-bb1f-48ac-9290-3f3e9bb98c51" />
+  <Project Path="com.lcz.Common/com.lcz.Common.csproj" />
+  <Project Path="com.lcz.DAL/com.lcz.DAL.csproj" Id="4f54530d-c9b8-4d91-a728-3078ded51e4d" />
+  <Project Path="com.lcz.Models/com.lcz.Models.csproj" Id="be779fad-f1ae-4d21-b684-fe3cff58dc65" />
+  <Project Path="com.lcz.Simulator/com.lcz.Simulator.csproj" Id="d1a304f2-2222-4408-bef6-2bc27905a2b0" />
+  <Project Path="com.lcz.UI/com.lcz.UI.csproj" Id="21a920dc-10c4-449a-96cd-e92612db5309" />
+</Solution>

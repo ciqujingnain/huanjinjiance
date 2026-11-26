@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="HIC.System.Windows.Forms.DataVisualization" Version="1.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\com.lcz.BLL\com.lcz.BLL.csproj" />
+    <ProjectReference Include="..\com.lcz.Common\com.lcz.Common.csproj" />
+    <ProjectReference Include="..\com.lcz.Comm\com.lcz.Comm.csproj" />
+    <ProjectReference Include="..\com.lcz.Models\com.lcz.Models.csproj" />
+  </ItemGroup>
+
+</Project>
