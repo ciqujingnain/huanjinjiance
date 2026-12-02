@@ -10,7 +10,7 @@ namespace com.lcz.Common
 
         public static bool IsAdmin => (Role == 1);//是否为管理员，用于判断
 
-        public static void SetUser(string name, int role)
+        public static void SetUser(string name, int role)//我觉得该改改，以后想想怎么改。。。这里以后加个错误窗口
         {
 
             if (string.IsNullOrWhiteSpace(name))

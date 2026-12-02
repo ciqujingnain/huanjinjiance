@@ -1,4 +1,5 @@
-﻿using System;
+﻿using com.lcz.Common;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -13,6 +14,7 @@ namespace com.lcz.UI
         public FrmMain()
         {
             InitializeComponent();
+            space.Text = "用户名：" + AppSession.UserName;
         }
 
         private void FrmMain_Load(object sender, EventArgs e)
@@ -20,14 +22,13 @@ namespace com.lcz.UI
 
         }
 
-        private void statusStrip1_ItemClicked(object sender, ToolStripItemClickedEventArgs e)
+        private void buttonall_Click(object sender, EventArgs e)
         {
-
+            Button btn = sender as Button;
+            if (btn == null) return;
+            display.Text = "这里以后放【" + btn.Text + "】页面";
         }
 
-        private void toolStripStatusLabel1_Click(object sender, EventArgs e)
-        {
-
-        }
+       
     }
 }
